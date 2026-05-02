@@ -1,0 +1,11 @@
+{
+  "name": "saas-boilerplate-mern",
+  "version": "1.0.0",
+  "description": "The ultimate production-ready starter kit with Auth and Billing.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
